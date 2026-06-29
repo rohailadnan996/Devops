@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "admin-id",
+      "username": "admin",
+      "password": "admin123",
+      "role": "Admin",
+      "officeLocation": "Headquarters",
+      "department": "Management"
+    },
+    {
+      "id": "user1-id",
+      "username": "alice",
+      "password": "alice123",
+      "role": "User",
+      "officeLocation": "Chicago Office",
+      "department": "Engineering"
+    },
+    {
+      "id": "user2-id",
+      "username": "bob",
+      "password": "bob123",
+      "role": "User",
+      "officeLocation": "New York Office",
+      "department": "Marketing"
+    },
+    {
+      "id": "user3-id",
+      "username": "charlie",
+      "password": "charlie123",
+      "role": "User",
+      "officeLocation": "Chicago Office",
+      "department": "Engineering"
+    },
+    {
+      "id": "user4-id",
+      "username": "diana",
+      "password": "diana123",
+      "role": "User",
+      "officeLocation": "London Office",
+      "department": "Operations"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Deploy TaskFlow App",
+      "description": "Configure public directory, PHP router, and ensure data.json is stored relative to the app folder on the shared server.",
+      "assignedTo": "user1-id",
+      "status": "Pending",
+      "isAccepted": true,
+      "priority": "High",
+      "category": "Deployment",
+      "timestampCreated": "2026-05-18T09:00:00.000Z",
+      "deadline": "2026-05-22"
+    },
+    {
+      "id": "task-2",
+      "title": "System Security Audit",
+      "description": "Perform full code review of PHP endpoints, request sanitation, and secure storage file permissions.",
+      "assignedTo": "admin-id",
+      "status": "Pending",
+      "isAccepted": false,
+      "priority": "Medium",
+      "category": "Security",
+      "timestampCreated": "2026-05-19T10:15:00.000Z",
+      "deadline": "2026-05-25"
+    },
+    {
+      "id": "task-3",
+      "title": "Marketing Campaign Q3",
+      "description": "Prepare dynamic campaign slides, select keywords, and design newsletter templates for autumn launch.",
+      "assignedTo": "user2-id",
+      "status": "Pending",
+      "isAccepted": true,
+      "priority": "High",
+      "category": "Marketing",
+      "timestampCreated": "2026-05-19T14:30:00.000Z",
+      "deadline": "2026-05-24"
+    },
+    {
+      "id": "task-4",
+      "title": "Vite Configuration Clean-up",
+      "description": "Remove unused public prefix path and optimize modern multi-site deployment routes.",
+      "assignedTo": "user3-id",
+      "status": "Completed",
+      "isAccepted": true,
+      "priority": "Low",
+      "category": "Infrastructure",
+      "timestampCreated": "2026-05-15T08:00:00.000Z",
+      "timestampCompleted": "2026-05-17T17:45:00.000Z",
+      "deadline": "2026-05-18",
+      "completionComment": "Cleaned relative routing and double-checked build outputs. All fully verified on mobile and web viewports."
+    },
+    {
+      "id": "task-5",
+      "title": "Server Load Analysis",
+      "description": "Analyze response timings and data.json read/write latency under multiple requests simulation.",
+      "assignedTo": "user4-id",
+      "status": "Pending",
+      "isAccepted": false,
+      "priority": "Medium",
+      "category": "Infrastructure",
+      "timestampCreated": "2026-05-20T06:00:00.000Z",
+      "deadline": "2026-05-28"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user1-id",
+      "title": "New Assignment",
+      "message": "You have been assigned the High priority task: Deploy TaskFlow App.",
+      "type": "assignment",
+      "isRead": false,
+      "timestamp": "2026-05-18T09:00:00.000Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "admin-id",
+      "title": "Task Completed",
+      "message": "charlie completed 'Vite Configuration Clean-up' with comments: 'Cleaned relative routing...'",
+      "type": "completion",
+      "isRead": false,
+      "timestamp": "2026-05-17T17:45:00.000Z"
+    }
+  ]
+}

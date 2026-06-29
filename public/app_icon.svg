@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient (Subtle 3D Ambient Top-to-Bottom off-white) -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="20%" stop-color="#fcfdfd" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+
+    <!-- Clipboard Border Gradient (Green to Blue) -->
+    <linearGradient id="clipBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18a676" />
+      <stop offset="60%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <!-- Clipboard Lines Gradient -->
+    <linearGradient id="linesGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18a676" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+
+    <!-- Checkmark Badge Gradient (Vibrant Green) -->
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#18a676" />
+    </linearGradient>
+
+    <!-- Premium Soft Drop Shadow for Depth -->
+    <filter id="shadowFilter" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="32" flood-color="#0f172a" flood-opacity="0.08" />
+    </filter>
+
+    <!-- Glow for the Floating Checkmark Badge -->
+    <filter id="badgeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#18a676" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Outer Card background with rich rounded smooth corners -->
+  <rect width="512" height="512" rx="124" fill="url(#bgGradient)" filter="url(#shadowFilter)" />
+
+  <!-- The Clipboard Border (Beautifully proportioned and centered) -->
+  <rect x="136" y="116" width="240" height="296" rx="42" fill="#ffffff" stroke="url(#clipBorder)" stroke-width="15" />
+
+  <!-- Clipboard Top Binder Clip -->
+  <path d="M 190 116 C 190 82, 322 82, 322 116 Z" fill="#115e43" />
+  <rect x="190" y="90" width="132" height="34" rx="13" fill="#18a676" />
+  <circle cx="256" cy="107" r="7" fill="#f8fafc" />
+
+  <!-- Clipboard Checklist Lines (Clean, custom styled, exact positions) -->
+  <rect x="178" y="184" width="144" height="17" rx="8.5" fill="url(#linesGrad)" opacity="0.9" />
+  <rect x="178" y="240" width="116" height="17" rx="8.5" fill="url(#linesGrad)" opacity="0.9" />
+  <rect x="178" y="296" width="132" height="17" rx="8.5" fill="url(#linesGrad)" opacity="0.9" />
+
+  <!-- The Floating Green Badge with Checkmark -->
+  <g filter="url(#badgeGlow)">
+    <circle cx="356" cy="272" r="54" fill="url(#badgeGrad)" />
+    <!-- Sleek Custom White Checkmark -->
+    <path d="M 330 272 L 349 291 L 383 251" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

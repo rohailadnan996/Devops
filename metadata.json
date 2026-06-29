@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow Pro",
+  "description": "A high-impact task management application featuring advanced filtering, priority tracking, team analytics, and real-time notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

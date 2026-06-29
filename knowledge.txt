@@ -1,0 +1,100 @@
+=============================================
+TASKFLOW PRO - AUTHORITATIVE APPLICATION KNOWLEDGE
+=============================================
+
+This document contains the official knowledge base, user guide, and answers to Frequently Asked Questions (FAQs) for TaskFlow Pro. 
+The Gemini AI assistant uses this context to provide accurate, reliable help to TaskFlow Pro users.
+
+---------------------------------------------
+1. GENERAL OVERVIEW & VALUE PROPOSITION
+---------------------------------------------
+TaskFlow Pro is a high-powered, real-time, responsive task management and team collaboration dashboard.
+Designed for high-impact teams, it provides deep analytics, fine-grained task status control, robust filtering/sorting options, real-time toast and persistent notifications, and a multi-user administrative interface.
+
+---------------------------------------------
+2. CORE APPLICATION FEATURES & WORKFLOWS
+---------------------------------------------
+
+A. USER & TEAM MANAGEMENT (`Manage Users` panel / `Team Analytics`)
+   - Users can belong to two distinct roles: 'Admin' or 'User'.
+   - Admins have full control over creating, editing (via the "Manage Users" popup modal or inline edit buttons), and deleting users.
+   - User profile details include:
+     * Unique User ID (or username)
+     * Username & Password
+     * Role (Admin or User)
+     * Office Location (e.g., Tokyo, New York, London, Paris, San Francisco, Remote)
+     * Department (e.g., Engineering, Marketing, Design, Sales, Product, HR)
+   - When editing a user, their username, password, role, location, and department can be modified.
+   - If the user's ID is changed, all historical tasks previously assigned to their old ID are safely re-assigned to their new ID automatically to preserve record integrity.
+   - Active user analytics: Shows task counts per user, departmental breakdowns, and office location stats.
+
+B. TASK OPERATIONS & LIFECYCLE
+   - Tasks are the fundamental unit of work in TaskFlow Pro.
+   - Task Schema attributes:
+     * Title: Concisely describes the objective.
+     * Description: Detailed explanation of requirements.
+     * Assigned User: Tied to a registered user of the platform.
+     * Priority: Low, Medium, or High (color-coded).
+     * Deadline: Due date and time.
+     * Status: Pending (active) or Completed (archived, marked with checkbox).
+     * Acceptance: Tasks can be checked/marked for validation.
+     * Comments: Sequential discussion thread per task.
+   - Creating Tasks:
+     * Access the "+ Create Task" modal.
+     * Enter details, select priority, deadline, and assign to either an Individual User, a Whole Office, or a Whole Department.
+     * Bulk Assignment: Assigning a task to a "Whole Office" or "Whole Department" will automatically create a duplicate of the task for EVERY user in that specified location or department.
+   - Editing tasks:
+     * Inline updating: Mark as Completed directly using the checkbox.
+     * Change deadline directly via the edit calendar action.
+     * Add direct comments: Click the Comment icon to open the dialogue and append thoughts.
+
+C. ADVANCED FILTERING, SORTING, & INTERFACE MODES
+   - Search: Filter tasks instantly by title or description using the search input.
+   - Status Filters: Toggle between "All Tasks", "Pending Tasks", and "Completed Tasks".
+   - Priority Filters: Direct filtering by "Low", "Medium", or "High" priority.
+   - Location & Department Filters: Dynamically generated from the set of active users, allowing managers to see tasks only for specific locations or teams.
+   - Acceptance Filter: Toggle "All", "Accepted", or "Unaccepted" tasks.
+   - Sorting Control:
+     * "Recently Added": Newest tasks appear first.
+     * "Urgent First": Tasks with the closest deadline are displayed first.
+     * "High Priority": Tasks are grouped by High, Medium, then Low priority order.
+   - Layout Toggles:
+     * "Grid View": Visual dashboard with distinct task cards.
+     * "Table View": Compressed spreadsheet-like rows, ideal for density and quick reviews.
+
+D. EXPORT CAPABILITIES
+   - "Export Pending" button: Converts all currently pending (incomplete) tasks into a standard CSV format and downloads it directly to the user's local machine for use in Excel, Google Sheets, or local database imports.
+
+E. REAL-TIME NOTIFICATIONS & TOAST ALERTS
+   - Event Triggers: Adding tasks, updating task statuses, user mutations, or comments generates real-time notifications.
+   - Dynamic Toast: Slide-out alert system at the screen margin with custom headers, ensuring users never miss critical updates.
+   - Persistent Inbox: Click the notification bell to view historical alerts, mark them as read, or clear old records.
+   - Browser API Integration: If given permission, TaskFlow Pro uses native web permissions to trigger system-level desktop notifications in the background.
+
+---------------------------------------------
+3. FREQUENTLY ASKED QUESTIONS (FAQS) & TROUBLESHOOTING
+---------------------------------------------
+
+Q: How do I create a task for multiple users at once?
+A: In the "Create Task" form, change the "Assign Type" from "Individual User" to either "Whole Office" or "Whole Department". Select your target office (e.g., London) or department (e.g., Engineering), and TaskFlow Pro will automatically duplicate and distribute that task to every user who matches that location or department.
+
+Q: Who can delete or modify registered team members?
+A: Only accounts with the 'Admin' role can view, edit, or delete other users. Regular 'User' accounts can see overall analytics but cannot perform mutations or access the user management popup window.
+
+Q: What happens if I rename or edit a user's ID/username?
+A: TaskFlow Pro guarantees dynamic consistency. When an Admin updates a user's unique identity/username, the task system automatically scans all current tasks and updates their assignments to match the new ID, so no tasks become orphaned or unassigned.
+
+Q: How do I export task reports?
+A: Simply click the "Export Pending" button in the control panel. This will immediately download a `.csv` file containing the Title, Description, Assignment details, Priority, and Deadline of all current uncompleted tasks.
+
+Q: Do notifications persist across sessions?
+A: By default, notifications and core data are managed securely via our server-side storage, ensuring consistency of tasks, user roles, and recent activity notes.
+
+Q: I am not receiving browser popup alerts. How can I fix this?
+A: Make sure you grant browser permission for notifications when prompted by the app. If you blocked it previously, click the lock icon in your browser's address bar next to the URL, change "Notifications" to "Allow", and reload the tab.
+
+Q: How do I edit a task's due date?
+A: In table or grid view, find the clock/calendar badge on the task card or row, click on the edit button adjacent to it, select your new deadline and click "Save". This action triggers a real-time notification to the assignee.
+
+Q: Can multiple users log in simultaneously?
+A: Yes! TaskFlow Pro supports multi-user collaboration. As changes occur, actions are logged and synchronized across the dashboard.
